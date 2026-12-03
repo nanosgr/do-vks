@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <record id="ng_formula_auxiliar_view_list" model="ir.ui.view">
+        <field name="name">ng.formula.auxiliar.list</field>
+        <field name="model">ng.formula.auxiliar</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle" />
+                <field name="formato" />
+                <field name="descripcion" />
+                <field name="formula" />
+                <field
+                    name="company_id"
+                    groups="base.group_multi_company"
+                    optional="hide"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="ng_formula_auxiliar_view_form" model="ir.ui.view">
+        <field name="name">ng.formula.auxiliar.form</field>
+        <field name="model">ng.formula.auxiliar</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field
+                            name="formato"
+                            placeholder="RETENCION_FIJA(&lt;importe&gt;)"
+                        />
+                        <field name="name" readonly="1" />
+                        <field name="descripcion" />
+                        <field
+                            name="formula"
+                            class="font-monospace"
+                            placeholder="TABLA(GANANCIAS, ? &gt;= COL2 AND (? &lt; COL3 OR COL3 = NULL), COL4)"
+                        />
+                        <field name="sequence" />
+                        <field name="active" widget="boolean_toggle" />
+                        <field name="company_id" groups="base.group_multi_company" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="ng_formula_auxiliar_view_search" model="ir.ui.view">
+        <field name="name">ng.formula.auxiliar.search</field>
+        <field name="model">ng.formula.auxiliar</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="formula" />
+                <filter
+                    name="inactive"
+                    string="Archivadas"
+                    domain="[('active', '=', False)]"
+                />
+            </search>
+        </field>
+    </record>
+
+    <record id="ng_formula_auxiliar_action" model="ir.actions.act_window">
+        <field name="name">Fórmulas auxiliares</field>
+        <field name="res_model">ng.formula.auxiliar</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

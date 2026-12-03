@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <record id="ng_tabla_view_list" model="ir.ui.view">
+        <field name="name">ng.tabla.list</field>
+        <field name="model">ng.tabla</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="code" />
+                <field name="name" />
+                <field
+                    name="company_id"
+                    groups="base.group_multi_company"
+                    optional="hide"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="ng_tabla_view_form" model="ir.ui.view">
+        <field name="name">ng.tabla.form</field>
+        <field name="model">ng.tabla</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="code" />
+                            <field name="name" />
+                        </group>
+                        <group>
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page name="filas" string="Filas">
+                            <p class="text-muted">
+                                En las fórmulas cada fila se expone como COL1..COL9,
+                                convertidas según el tipo de cada columna (vacío = NULL).
+                            </p>
+                            <field name="fila_ids">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle" />
+                                    <field name="col1" optional="show" />
+                                    <field name="col2" optional="show" />
+                                    <field name="col3" optional="show" />
+                                    <field name="col4" optional="show" />
+                                    <field name="col5" optional="show" />
+                                    <field name="col6" optional="show" />
+                                    <field name="col7" optional="hide" />
+                                    <field name="col8" optional="hide" />
+                                    <field name="col9" optional="hide" />
+                                </list>
+                            </field>
+                        </page>
+                        <page name="columnas" string="Columnas">
+                            <group>
+                        <group string="Columna 1">
+                            <field name="col1_name" string="Nombre" />
+                            <field name="col1_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 2">
+                            <field name="col2_name" string="Nombre" />
+                            <field name="col2_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 3">
+                            <field name="col3_name" string="Nombre" />
+                            <field name="col3_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 4">
+                            <field name="col4_name" string="Nombre" />
+                            <field name="col4_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 5">
+                            <field name="col5_name" string="Nombre" />
+                            <field name="col5_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 6">
+                            <field name="col6_name" string="Nombre" />
+                            <field name="col6_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 7">
+                            <field name="col7_name" string="Nombre" />
+                            <field name="col7_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 8">
+                            <field name="col8_name" string="Nombre" />
+                            <field name="col8_type" string="Tipo" />
+                        </group>
+                        <group string="Columna 9">
+                            <field name="col9_name" string="Nombre" />
+                            <field name="col9_type" string="Tipo" />
+                        </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="ng_tabla_action" model="ir.actions.act_window">
+        <field name="name">Tablas</field>
+        <field name="res_model">ng.tabla</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

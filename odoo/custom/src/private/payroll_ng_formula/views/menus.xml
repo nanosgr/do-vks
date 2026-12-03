@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <menuitem
+        id="ng_novedad_menu"
+        name="Novedades"
+        parent="payroll.payroll_menu_root"
+        action="ng_novedad_action"
+        sequence="30"
+    />
+    <menuitem
+        id="ng_menu_configuration"
+        name="Fórmulas NG"
+        parent="payroll.payroll_menu_configuration"
+        sequence="50"
+    />
+    <menuitem
+        id="ng_formula_auxiliar_menu"
+        parent="ng_menu_configuration"
+        action="ng_formula_auxiliar_action"
+        sequence="10"
+    />
+    <menuitem
+        id="ng_tabla_menu"
+        parent="ng_menu_configuration"
+        action="ng_tabla_action"
+        sequence="20"
+    />
+    <menuitem
+        id="ng_novedad_tipo_menu"
+        parent="ng_menu_configuration"
+        action="ng_novedad_tipo_action"
+        sequence="30"
+    />
+    <menuitem
+        id="ng_probar_formula_menu"
+        parent="ng_menu_configuration"
+        action="ng_probar_formula_action"
+        sequence="40"
+    />
+</odoo>
