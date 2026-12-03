@@ -201,3 +201,22 @@
   target: payroll $ODOO_VERSION
   merges:
     - payroll $ODOO_VERSION
+
+# Liquidación de sueldos con el motor de fórmulas NG (ng_motor, ver pip.txt)
+./payroll_ng_formula:
+  defaults:
+    depth: $DEPTH_DEFAULT
+  remotes:
+    nanosgr: https://github.com/nanosgr/payroll_ng_formula.git
+  target: nanosgr $ODOO_VERSION
+  merges:
+    - nanosgr $ODOO_VERSION
+
+./l10n_ar_payroll:
+  defaults:
+    depth: $DEPTH_DEFAULT
+  remotes:
+    nanosgr: https://github.com/nanosgr/l10n_ar_payroll.git
+  target: nanosgr $ODOO_VERSION
+  merges:
+    - nanosgr $ODOO_VERSION

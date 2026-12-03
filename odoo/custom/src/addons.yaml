@@ -55,3 +55,7 @@ tms:
 payroll:
   - payroll
   - payroll_rule_tag
+payroll_ng_formula:
+  - payroll_ng_formula
+l10n_ar_payroll:
+  - l10n_ar_payroll
