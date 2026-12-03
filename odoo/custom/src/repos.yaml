@@ -192,3 +192,12 @@
   target: nanosgr $ODOO_VERSION
   merges:
     - nanosgr $ODOO_VERSION
+
+./payroll:
+  defaults:
+    depth: $DEPTH_DEFAULT
+  remotes:
+    payroll: https://github.com/OCA/payroll.git
+  target: payroll $ODOO_VERSION
+  merges:
+    - payroll $ODOO_VERSION

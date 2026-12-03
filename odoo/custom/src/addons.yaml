@@ -52,3 +52,6 @@ l10n_ar_afipws_constancia:
   - l10n_ar_afipws_constancia
 tms:
   - "*"
+payroll:
+  - payroll
+  - payroll_rule_tag
