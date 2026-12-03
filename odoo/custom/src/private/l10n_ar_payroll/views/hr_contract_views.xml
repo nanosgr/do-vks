@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <record id="hr_contract_view_form" model="ir.ui.view">
+        <field name="name">hr.contract.form.ar.payroll</field>
+        <field name="model">hr.contract</field>
+        <field name="inherit_id" ref="hr_contract.hr_contract_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='information']" position="after">
+                <page name="ar_payroll" string="Liquidación (AR)">
+                    <group>
+                        <group string="Convenio">
+                            <field name="ar_convenio_id" />
+                            <field name="ar_categoria_id" />
+                            <field name="ar_liquidacion" />
+                            <field name="ar_jornada" />
+                            <field name="ar_proporcional" />
+                        </group>
+                        <group string="Remuneración">
+                            <field name="ar_adicional" />
+                            <field name="ar_auxiliar" />
+                            <field name="ar_porcentaje" />
+                            <field name="ar_dias" />
+                            <field name="ar_horas" />
+                            <field name="ar_vacaciones" />
+                        </group>
+                        <group string="Antigüedad">
+                            <field name="ar_fecha_antiguedad" />
+                            <field name="ar_antiguedad_adicional" />
+                        </group>
+                        <group string="Obra social / sindicato">
+                            <field name="ar_obra_social_id" />
+                            <field name="ar_sindicato_id" />
+                        </group>
+                        <group string="AFIP">
+                            <field name="ar_situacion_id" />
+                            <field name="ar_condicion_id" />
+                            <field name="ar_actividad_id" />
+                            <field name="ar_modalidad_id" />
+                            <field name="ar_incapacidad_id" />
+                            <field name="ar_zona_id" />
+                        </group>
+                        <group string="Cambios de situación de revista en el mes">
+                            <field name="ar_situacion_revista_1_id" />
+                            <field name="ar_dia_inicio_1" />
+                            <field name="ar_situacion_revista_2_id" />
+                            <field name="ar_dia_inicio_2" />
+                            <field name="ar_situacion_revista_3_id" />
+                            <field name="ar_dia_inicio_3" />
+                        </group>
+                    </group>
+                    <separator string="Conceptos individuales" />
+                    <field
+                        name="ar_asignacion_ids"
+                        context="{'default_ambito': 'contrato'}"
+                    >
+                        <list editable="bottom">
+                            <field name="ambito" column_invisible="1" />
+                            <field name="sequence" widget="handle" />
+                            <field name="rule_id" />
+                            <field name="tipo_liquidacion" />
+                            <field name="numero_recibo" optional="hide" />
+                            <field name="unidad_manual" />
+                            <field name="importe_manual" />
+                            <field name="date_from" />
+                            <field name="date_to" />
+                            <field name="descripcion" optional="hide" />
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

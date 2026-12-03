@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo noupdate="1">
+    <record id="tag_sueldo_suss_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos Sueldo + SUSS</field>
+        <field name="code">SUELDO_SUSS_SICOSS</field>
+    </record>
+    <record id="tag_premios_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos de Premios para SICOSS</field>
+        <field name="code">PREMIOS_SICOSS</field>
+    </record>
+    <record id="tag_sac_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos de SAC para SICOSS</field>
+        <field name="code">SAC_SICOSS</field>
+    </record>
+    <record id="tag_vacaciones_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos de Vacaciones para SICOSS</field>
+        <field name="code">VACACIONES_SICOSS</field>
+    </record>
+    <record id="tag_horas_extras_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Horas Extras para SICOSS</field>
+        <field name="code">HORAS_EXTRAS_SICOSS</field>
+    </record>
+    <record id="tag_adicionales_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos Adicionales para SICOSS</field>
+        <field name="code">ADICIONALES_SICOSS</field>
+    </record>
+    <record id="tag_adicionales_os_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Aportes Adicionales de Obra Social</field>
+        <field name="code">ADICIONALES_OS_SICOSS</field>
+    </record>
+    <record id="tag_aportes_os_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Aportes de Obra Social para SICOSS</field>
+        <field name="code">APORTES_OS_SICOSS</field>
+    </record>
+    <record id="tag_rectificacion_remun_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos de Rectificación de Remuneraciones</field>
+        <field name="code">RECTIFICACION_REMUN_SICOSS</field>
+    </record>
+    <record id="tag_zona_desfavorable_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos Zona Desfavorable para SICOSS</field>
+        <field name="code">ZONA_DESFAVORABLE_SICOSS</field>
+    </record>
+    <record id="tag_maternidad_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos de Maternidad para SICOSS</field>
+        <field name="code">MATERNIDAD_SICOSS</field>
+    </record>
+    <record id="tag_no_remunera_descuento_sicoss" model="hr.salary.rule.tag">
+        <field name="name">Conceptos No Remunerativos con Descuento SICOSS</field>
+        <field name="code">NO_REMUNERA_DESCUENTO_SICOSS</field>
+    </record>
+</odoo>

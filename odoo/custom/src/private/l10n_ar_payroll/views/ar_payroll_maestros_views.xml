@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <!-- Códigos AFIP -->
+    <record id="ar_payroll_codigo_view_list" model="ir.ui.view">
+        <field name="name">ar.payroll.codigo.list</field>
+        <field name="model">ar.payroll.codigo</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="tipo" />
+                <field name="code" />
+                <field name="name" />
+                <field name="sequence" optional="hide" />
+                <field name="active" widget="boolean_toggle" optional="hide" />
+            </list>
+        </field>
+    </record>
+    <record id="ar_payroll_codigo_view_search" model="ir.ui.view">
+        <field name="name">ar.payroll.codigo.search</field>
+        <field name="model">ar.payroll.codigo</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="code" />
+                <field name="name" />
+                <field name="tipo" />
+                <group>
+                    <filter
+                        name="group_tipo"
+                        string="Tipo"
+                        context="{'group_by': 'tipo'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="ar_payroll_codigo_action" model="ir.actions.act_window">
+        <field name="name">Códigos AFIP</field>
+        <field name="res_model">ar.payroll.codigo</field>
+        <field name="view_mode">list</field>
+        <field name="context">{'search_default_group_tipo': 1}</field>
+    </record>
+
+    <!-- Obras sociales / sindicatos -->
+    <record id="ar_payroll_obra_social_view_list" model="ir.ui.view">
+        <field name="name">ar.payroll.obra_social.list</field>
+        <field name="model">ar.payroll.obra_social</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="code" />
+                <field name="name" />
+                <field name="aporte_porcentaje" />
+                <field name="aporte_importe" optional="hide" />
+                <field name="retencion_porcentaje" />
+                <field name="retencion_importe" optional="hide" />
+                <field name="active" widget="boolean_toggle" optional="hide" />
+            </list>
+        </field>
+    </record>
+    <record id="ar_payroll_obra_social_action" model="ir.actions.act_window">
+        <field name="name">Obras sociales</field>
+        <field name="res_model">ar.payroll.obra_social</field>
+        <field name="view_mode">list</field>
+    </record>
+    <record id="ar_payroll_sindicato_view_list" model="ir.ui.view">
+        <field name="name">ar.payroll.sindicato.list</field>
+        <field name="model">ar.payroll.sindicato</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="code" />
+                <field name="name" />
+                <field name="aporte_porcentaje" />
+                <field name="aporte_importe" optional="hide" />
+                <field name="retencion_porcentaje" />
+                <field name="retencion_importe" optional="hide" />
+            </list>
+        </field>
+    </record>
+    <record id="ar_payroll_sindicato_action" model="ir.actions.act_window">
+        <field name="name">Sindicatos</field>
+        <field name="res_model">ar.payroll.sindicato</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- Convenios y categorías -->
+    <record id="ar_payroll_convenio_view_list" model="ir.ui.view">
+        <field name="name">ar.payroll.convenio.list</field>
+        <field name="model">ar.payroll.convenio</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle" />
+                <field name="code" />
+                <field name="name" />
+                <field name="liquidacion" />
+                <field name="struct_id" />
+            </list>
+        </field>
+    </record>
+    <record id="ar_payroll_convenio_view_form" model="ir.ui.view">
+        <field name="name">ar.payroll.convenio.form</field>
+        <field name="model">ar.payroll.convenio</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="code" />
+                            <field name="name" />
+                            <field name="struct_id" />
+                            <field name="obra_social_id" />
+                        </group>
+                        <group>
+                            <field name="liquidacion" />
+                            <field name="dias" />
+                            <field name="horas" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                            <field name="active" widget="boolean_toggle" />
+                        </group>
+                    </group>
+                    <field name="categoria_ids">
+                        <list>
+                            <field name="sequence" widget="handle" />
+                            <field name="code" />
+                            <field name="name" />
+                            <field name="sueldo" />
+                            <field name="adicional" optional="hide" />
+                            <field name="auxiliar" optional="hide" />
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="ar_payroll_convenio_action" model="ir.actions.act_window">
+        <field name="name">Convenios</field>
+        <field name="res_model">ar.payroll.convenio</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="ar_payroll_categoria_view_form" model="ir.ui.view">
+        <field name="name">ar.payroll.categoria.form</field>
+        <field name="model">ar.payroll.categoria</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="convenio_id" />
+                            <field name="code" />
+                            <field name="name" />
+                            <field name="jornada" />
+                        </group>
+                        <group>
+                            <field name="sueldo" />
+                            <field name="adicional" />
+                            <field name="auxiliar" />
+                        </group>
+                    </group>
+                    <separator string="Escala salarial" />
+                    <field name="escala_ids">
+                        <list editable="top">
+                            <field name="date_from" />
+                            <field name="date_to" />
+                            <field name="sueldo" />
+                            <field name="adicional" />
+                            <field name="auxiliar" />
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="ar_payroll_escala_view_list" model="ir.ui.view">
+        <field name="name">ar.payroll.categoria.escala.list</field>
+        <field name="model">ar.payroll.categoria.escala</field>
+        <field name="arch" type="xml">
+            <list editable="top">
+                <field name="convenio_id" />
+                <field name="categoria_id" />
+                <field name="date_from" />
+                <field name="date_to" />
+                <field name="sueldo" />
+                <field name="adicional" optional="show" />
+                <field name="auxiliar" optional="hide" />
+            </list>
+        </field>
+    </record>
+    <record id="ar_payroll_escala_view_search" model="ir.ui.view">
+        <field name="name">ar.payroll.categoria.escala.search</field>
+        <field name="model">ar.payroll.categoria.escala</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="convenio_id" />
+                <field name="categoria_id" />
+                <group>
+                    <filter
+                        name="group_convenio"
+                        string="Convenio"
+                        context="{'group_by': 'convenio_id'}"
+                    />
+                    <filter
+                        name="group_categoria"
+                        string="Categoría"
+                        context="{'group_by': 'categoria_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="ar_payroll_escala_action" model="ir.actions.act_window">
+        <field name="name">Escalas salariales</field>
+        <field name="res_model">ar.payroll.categoria.escala</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- Asignaciones -->
+    <record id="ar_payroll_asignacion_view_list" model="ir.ui.view">
+        <field name="name">ar.payroll.asignacion.list</field>
+        <field name="model">ar.payroll.asignacion</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle" />
+                <field name="ambito" />
+                <field
+                    name="struct_id"
+                    invisible="ambito != 'estructura'"
+                    required="ambito == 'estructura'"
+                />
+                <field
+                    name="contract_id"
+                    invisible="ambito != 'contrato'"
+                    required="ambito == 'contrato'"
+                />
+                <field name="rule_id" />
+                <field name="tipo_liquidacion" />
+                <field name="numero_recibo" optional="hide" />
+                <field name="unidad_manual" />
+                <field name="importe_manual" />
+                <field name="date_from" />
+                <field name="date_to" />
+                <field name="descripcion" optional="hide" />
+                <field
+                    name="company_id"
+                    groups="base.group_multi_company"
+                    optional="hide"
+                />
+            </list>
+        </field>
+    </record>
+    <record id="ar_payroll_asignacion_view_search" model="ir.ui.view">
+        <field name="name">ar.payroll.asignacion.search</field>
+        <field name="model">ar.payroll.asignacion</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="rule_id" />
+                <field name="struct_id" />
+                <field name="employee_id" />
+                <filter
+                    name="general"
+                    string="Generales"
+                    domain="[('ambito', '=', 'general')]"
+                />
+                <filter
+                    name="estructura"
+                    string="Por estructura"
+                    domain="[('ambito', '=', 'estructura')]"
+                />
+                <filter
+                    name="contrato"
+                    string="Individuales"
+                    domain="[('ambito', '=', 'contrato')]"
+                />
+                <group>
+                    <filter
+                        name="group_ambito"
+                        string="Ámbito"
+                        context="{'group_by': 'ambito'}"
+                    />
+                    <filter
+                        name="group_rule"
+                        string="Concepto"
+                        context="{'group_by': 'rule_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="ar_payroll_asignacion_action" model="ir.actions.act_window">
+        <field name="name">Asignación de conceptos</field>
+        <field name="res_model">ar.payroll.asignacion</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- Menús -->
+    <menuitem
+        id="ar_payroll_menu_configuration"
+        name="Argentina"
+        parent="payroll.payroll_menu_configuration"
+        sequence="60"
+    />
+    <menuitem
+        id="ar_payroll_convenio_menu"
+        parent="ar_payroll_menu_configuration"
+        action="ar_payroll_convenio_action"
+        sequence="10"
+    />
+    <menuitem
+        id="ar_payroll_escala_menu"
+        parent="ar_payroll_menu_configuration"
+        action="ar_payroll_escala_action"
+        sequence="20"
+    />
+    <menuitem
+        id="ar_payroll_asignacion_menu"
+        parent="ar_payroll_menu_configuration"
+        action="ar_payroll_asignacion_action"
+        sequence="30"
+    />
+    <menuitem
+        id="ar_payroll_obra_social_menu"
+        parent="ar_payroll_menu_configuration"
+        action="ar_payroll_obra_social_action"
+        sequence="40"
+    />
+    <menuitem
+        id="ar_payroll_sindicato_menu"
+        parent="ar_payroll_menu_configuration"
+        action="ar_payroll_sindicato_action"
+        sequence="50"
+    />
+    <menuitem
+        id="ar_payroll_codigo_menu"
+        parent="ar_payroll_menu_configuration"
+        action="ar_payroll_codigo_action"
+        sequence="60"
+    />
+</odoo>

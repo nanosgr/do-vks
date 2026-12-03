@@ -1,0 +1,288 @@
+id,tipo,code,name,sequence
+codigo_situacion_revista_1,situacion_revista,1,Activo,1
+codigo_situacion_revista_5,situacion_revista,5,Licencia por maternidad,5
+codigo_situacion_revista_6,situacion_revista,6,Suspensiones otras causales,6
+codigo_situacion_revista_9,situacion_revista,9,Suspendido. Ley 20477 artículo 223 bis,9
+codigo_situacion_revista_10,situacion_revista,10,Licencia por excedencia,10
+codigo_situacion_revista_11,situacion_revista,11,Licencia por maternidad Down,11
+codigo_situacion_revista_12,situacion_revista,12,Licencia por vacaciones,12
+codigo_situacion_revista_13,situacion_revista,13,Licencia sin goce de haberes,13
+codigo_situacion_revista_14,situacion_revista,14,Reserva de puesto,14
+codigo_situacion_revista_15,situacion_revista,15,E.S.E. Cese transitorio de servicios,15
+codigo_situacion_revista_16,situacion_revista,16,Personal Siniestrado de terceros uso por la ART,16
+codigo_situacion_revista_17,situacion_revista,17,Reingreso por disposición judicial,17
+codigo_situacion_revista_18,situacion_revista,18,ILT primeros 10 días,18
+codigo_situacion_revista_19,situacion_revista,19,ILT días 11 y siguientes,19
+codigo_situacion_revista_20,situacion_revista,20,Trabajador siniestrado en nómina de ART,20
+codigo_situacion_revista_21,situacion_revista,21,Trabajdor de temporada Reserva de puesto,21
+codigo_situacion_revista_31,situacion_revista,31,Activo - Funciones en el exterior,31
+codigo_situacion_revista_32,situacion_revista,32,Licencia por paternidad,32
+codigo_condicion_0,condicion,0,Jubilado Decreto N° 894/01,0
+codigo_condicion_1,condicion,1,Servicios comunes Mayor de 18 años,1
+codigo_condicion_2,condicion,2,Jubilado,2
+codigo_condicion_3,condicion,3,Menor,3
+codigo_condicion_5,condicion,5,Servicios diferenciados Mayor de 18 años,5
+codigo_condicion_6,condicion,6,Pre-jubilados sin relación de dependencia,6
+codigo_condicion_10,condicion,10,Pensión (NO SIPA),10
+codigo_condicion_11,condicion,11,Pensión no Contributiva (NO SIPA),11
+codigo_actividad_0,actividad,0,Zona de Desastre. Decreto 1386/01 excepto actividad agropecuaria,0
+codigo_actividad_1,actividad,1,Producción Primaria excepto actividad agropecuaria,1
+codigo_actividad_2,actividad,2,Producción de bienes sin comercialización,2
+codigo_actividad_3,actividad,3,Construcción de inmuebles,3
+codigo_actividad_4,actividad,4,Turismo,4
+codigo_actividad_5,actividad,5,Investigación  Científica y Tecnológica,5
+codigo_actividad_6,actividad,6,Administración  Publica. CON OBRA SOCIAL 23660,6
+codigo_actividad_7,actividad,7,Enseñanza Privada L.13047 no comprendidos en el D 137/05,7
+codigo_actividad_8,actividad,8,Servicio Doméstico,8
+codigo_actividad_9,actividad,9,Servicios energéticos Res.MTESS 268 y 824/09,9
+codigo_actividad_10,actividad,10,UNIVERSIDADES PRIVADAS. Personal no Docente D.1123/99,10
+codigo_actividad_11,actividad,11,Personal  Permanente Discont. Empresas de Servicios  Eventuales,11
+codigo_actividad_12,actividad,12,PIT -Programas  Intensivos de Trabajo,12
+codigo_actividad_13,actividad,13,Personal embarcado.,13
+codigo_actividad_14,actividad,14,Personal embarcado Dec 1255 S/res SSS 18/99,14
+codigo_actividad_15,actividad,15,L.R.T.-Directores SA; municipios; org; cent y descent. Emp mixt provin y otros,15
+codigo_actividad_16,actividad,16,No obligados con el SIJP (colegio,16
+codigo_actividad_17,actividad,17,Obligados al SIJP -sin Obra Social Nacional (Adm Púb y otros),17
+codigo_actividad_18,actividad,18,Provincia incorporada al SIJP sin obra social nacional con ART,18
+codigo_actividad_19,actividad,19,Provincia incorporada al SIJP sin obra social nacional sin ART,19
+codigo_actividad_20,actividad,20,Ley N° 24.331 Zona Franca,20
+codigo_actividad_21,actividad,21,Dec N° 1024/93 Empr del Estad,21
+codigo_actividad_22,actividad,22,Dec N° 1024/93 Empr del Estad,22
+codigo_actividad_23,actividad,23,ILT para actividad 21,23
+codigo_actividad_24,actividad,24,ILPPP o ILPPD para actividad 21,24
+codigo_actividad_25,actividad,25,ILPTP para actividad 21,25
+codigo_actividad_26,actividad,26,ILT para actividad 22,26
+codigo_actividad_27,actividad,27,Servicio exterior  Ley N° 22731,27
+codigo_actividad_28,actividad,28,ILPTP para actividad 22,28
+codigo_actividad_29,actividad,29,Personal embarcado Dec 1255 S/res SSS 18/99  con Obra Social,29
+codigo_actividad_30,actividad,30,AFA Decreto Nº 1212/03. Aportante autonomo,30
+codigo_actividad_31,actividad,31,Trabajador rural de la Armada Argentina,31
+codigo_actividad_32,actividad,32,CSJN Corte Supr de Justicia; Magistrados provinciales; Revisores de Cta,32
+codigo_actividad_33,actividad,33,Representante gremial en uso de licencia,33
+codigo_actividad_34,actividad,34,Docentes estatales nacionales. CON OBRA SOCIAL 23660- Dec 137/05,34
+codigo_actividad_35,actividad,35,Docentes estatales nacionales.SIN OBRA SOCIAL 23660 Dec 137/05,35
+codigo_actividad_36,actividad,36,Invest cientifico/tecnológico/docente universitario estatal nacional CON OBRA SOCIAL 23660 Dec 160/0,36
+codigo_actividad_37,actividad,37,Invest cientifico/tecnológico/docente universitario  estatal nacional SIN OBRA SOCIAL 23660 Dec 160/,37
+codigo_actividad_38,actividad,38,Docentes privados  Res 71/99 SSS - Dec 137/05,38
+codigo_actividad_39,actividad,39,No docentes privados Res 71/99 SSS,39
+codigo_actividad_40,actividad,40,Industria del software Ley N° 25922,40
+codigo_actividad_41,actividad,41,Trabajador de la Construcción Ley 25345 art. 36,41
+codigo_actividad_42,actividad,42,Asignaciones  Familiares y FNE con Obra Social Nacional,42
+codigo_actividad_43,actividad,43,Asignaciones  Familiares y FNE sin Obra Social Nacional,43
+codigo_actividad_44,actividad,44,Ley N° 24061 Dto.249/92,44
+codigo_actividad_45,actividad,45,Provincia incorporada al SIJP con obra social nacional con ART,45
+codigo_actividad_46,actividad,46,Provincia incorporada al SIJP  CON obra social nacional SIN ART,46
+codigo_actividad_47,actividad,47,Ley Nº 15223 con obra social,47
+codigo_actividad_48,actividad,48,Regimen nacional sin obra social nacional,48
+codigo_actividad_49,actividad,49,Actividades no clasificadas,49
+codigo_actividad_50,actividad,50,POLICIA DE LA RIOJA,50
+codigo_actividad_51,actividad,51,POLICIA DE JUJUY,51
+codigo_actividad_52,actividad,52,POLICIA DE TUCUMAN,52
+codigo_actividad_53,actividad,53,POLICIA DE CATAMARCA,53
+codigo_actividad_54,actividad,54,POLICIA DE RIO NEGRO,54
+codigo_actividad_55,actividad,55,POLICIA DE MENDOZA,55
+codigo_actividad_56,actividad,56,POLICIA DE SANTIAGO DEL ESTERO,56
+codigo_actividad_57,actividad,57,POLICIA DE SALTA,57
+codigo_actividad_58,actividad,58,POLICIA DE SAN JUAN,58
+codigo_actividad_59,actividad,59,POLICIA DE SAN LUIS,59
+codigo_actividad_60,actividad,60,SERVICIO PENITENCIARIO DE SAN LUIS,60
+codigo_actividad_61,actividad,61,POLICIA METROPOLITANA DEL GOBIERNO DE LA CIUDAD DE BS AS,61
+codigo_actividad_62,actividad,62,Personal sin estado policial POLICIA METROPOLITANA DEL GOB.CIUDAD DE BS AS,62
+codigo_actividad_63,actividad,63,SERVICIO PENITENCIARIO DE LA RIOJA,63
+codigo_actividad_64,actividad,64,SERVICIO PENITENCIARIO DE JUJUY,64
+codigo_actividad_65,actividad,65,SERVICIO PENITENCIARIO DE TUCUMAN,65
+codigo_actividad_66,actividad,66,SERVICIO PENITENCIARIO DE CATAMARCA,66
+codigo_actividad_67,actividad,67,SERVICIO PENITENCIARIO DE RIO NEGRO,67
+codigo_actividad_68,actividad,68,SERVICIO PENITENCIARIO DE MENDOZA,68
+codigo_actividad_69,actividad,69,Legisladores nacionales (diputados y senadores),69
+codigo_actividad_70,actividad,70,SERVICIO PENITENCIARIO DE  SANTIAGO DEL ESTERO,70
+codigo_actividad_71,actividad,71,SERVICIO PENITENCIARIO DE SALTA,71
+codigo_actividad_72,actividad,72,SERVICIO PENITENCIARIO DE SAN JUAN,72
+codigo_actividad_73,actividad,73,ILT p/actividad 91,73
+codigo_actividad_74,actividad,74,ILPPP o ILPPD p/actividad 91,74
+codigo_actividad_75,actividad,75,Docente de Prov incorporada/SIJP S/obra social nacional C/ART Dec 137/05,75
+codigo_actividad_76,actividad,76,Docente de Prov incorporada/SIJP S/obra social nacional S/ART Dec 137/05,76
+codigo_actividad_77,actividad,77,Docente de Prov incorporada/SIJP c/obra social nacional c/ART Dec 137/05,77
+codigo_actividad_78,actividad,78,Investig cientif/tecnológ/docente univ Prov incorp/SIPA S/O.Social Nac c/ART -Dec 160/05 Ley 2,78
+codigo_actividad_79,actividad,79,Investigador cientif/tecnológ/Prov incorporada al SIJP c/O Social NAC c/ART -Dec 160/05,79
+codigo_actividad_80,actividad,80,ILPTP p/ actividades 01 * 02 * 03 * 04* 05 *11*  13 * 49 * 91,80
+codigo_actividad_81,actividad,81,Funcionarios del Poder Judicial de la Nación Ley N° 24018,81
+codigo_actividad_82,actividad,82,Funcionarios del Poder Ejecutivo  y otros Ley N° 24018,82
+codigo_actividad_83,actividad,83,Presidente de la Nacion y Vicepresidente de la Nación,83
+codigo_actividad_84,actividad,84,Docentes privados  Res 71/99 SSS - Dec 137/05 sin Obra Social,84
+codigo_actividad_85,actividad,85,Magistrados provinciales; Revisores de Cta -docentes,85
+codigo_actividad_86,actividad,86,Decreto 1474/2007 actividad minera,86
+codigo_actividad_87,actividad,87,Ley 26508 docentes universitarios con Obra Social Nacional,87
+codigo_actividad_88,actividad,88,Ley 26508 docentes universitarios Sin Obra Social Nacional,88
+codigo_actividad_89,actividad,89,ILPTP p/ actividad 97,89
+codigo_actividad_90,actividad,90,ILT o ILPPP o ILPPD o ILPTP p/actividad 15,90
+codigo_actividad_91,actividad,91,Regimen previsional propio.  Obra Social L.23660 Y 24714,91
+codigo_actividad_92,actividad,92,Res 71/99 SSS y otros,92
+codigo_actividad_93,actividad,93,UNIVERSIDADES PRIVADAS. Personal Docente D.1123/99,93
+codigo_actividad_94,actividad,94,Decreto 953/99,94
+codigo_actividad_95,actividad,95,Ley Nº 15223 sin obra social,95
+codigo_actividad_96,actividad,96,Pers. Permanente Discontinuo Serv Eventuales Alcanzados p/ DtoN° 96/99,96
+codigo_actividad_97,actividad,97,Trabajador Agrario. Ley 25191,97
+codigo_actividad_98,actividad,98,Zona de Desastre Decreto N° 1386/01. Actividad Agropecuaria Ley N°26727,98
+codigo_actividad_99,actividad,99,Trabajador Agrario,99
+codigo_actividad_106,actividad,106,Administración Pública CON OBRA SOCIAL 23660 (con PAMI) Tipo de empleador especial,106
+codigo_actividad_109,actividad,109,Servicios energéticos Res.MTESS 268 y 824/09 - Provincias (sin PAMI y sin OS),109
+codigo_actividad_110,actividad,110,Servicios energéticos Res.MTESS 268 y 824/09 - Provincias con OS,110
+codigo_actividad_117,actividad,117,Obligados al SIJP -sin Obra Social Nacional (Adm Púb y otros) y SIN PAMI - Tipo de empleador especia,117
+codigo_actividad_901,actividad,901,Poder judicial (sin ART),901
+codigo_actividad_902,actividad,902,Poder judicial (con ART),902
+codigo_actividad_903,actividad,903,Poder Legislativo (sin ART),903
+codigo_actividad_904,actividad,904,Poder Legislativo (con ART),904
+codigo_actividad_905,actividad,905,Empleo público en gral (sin ART),905
+codigo_actividad_906,actividad,906,Empleo público en gral (con ART),906
+codigo_actividad_907,actividad,907,Docente (sin ART),907
+codigo_actividad_908,actividad,908,Docente (con ART),908
+codigo_actividad_909,actividad,909,Fuerza de seguridad (sin ART),909
+codigo_actividad_910,actividad,910,Fuerza de seguridad (con ART),910
+codigo_actividad_911,actividad,911,No clasificados (sin ART),911
+codigo_actividad_912,actividad,912,No clasificados (con ART),912
+codigo_actividad_913,actividad,913,Prestadores de servicios (monotributo y/o autónomos),913
+codigo_actividad_920,actividad,920,No obligados al SIPA - informativo (sin ART),920
+codigo_actividad_921,actividad,921,No obligados al SIPA - informativo (con ART),921
+codigo_modalidad_0,modalidad,0,Contrato Modalidad Promovida. Reducción  0%,0
+codigo_modalidad_1,modalidad,1,A tiempo parcial: Indeterminado /permanente,1
+codigo_modalidad_2,modalidad,2,Becarios- Residencias médicas Ley 22127,2
+codigo_modalidad_3,modalidad,3,De aprendizaje  l.25013,3
+codigo_modalidad_4,modalidad,4,Especial de Fomento del Empleo:   L.24465,4
+codigo_modalidad_5,modalidad,5,Fomento del empleo. L.24013 y 24465.,5
+codigo_modalidad_6,modalidad,6,Lanzamiento nueva actividad. Idem 005,6
+codigo_modalidad_7,modalidad,7,Período de prueba. Leyes 24465 y 25013,7
+codigo_modalidad_8,modalidad,8,A Tiempo completo indeterminado /Trabajo permanente,8
+codigo_modalidad_9,modalidad,9,Práctica laboral para jovenes.,9
+codigo_modalidad_10,modalidad,10,Pasantías. -sin obra obra social,10
+codigo_modalidad_11,modalidad,11,Trabajo de temporada.,11
+codigo_modalidad_12,modalidad,12,Trabajo eventual.,12
+codigo_modalidad_13,modalidad,13,Trabajo formación.,13
+codigo_modalidad_14,modalidad,14,Nuevo Período de Prueba .,14
+codigo_modalidad_15,modalidad,15,Puesto Nuevo Varones y Mujeres de  25 a 44 años Ley 25250,15
+codigo_modalidad_16,modalidad,16,Nuevo Periodo de Prueba Trabajador Discapacitado Art.34 Ley 24147,16
+codigo_modalidad_17,modalidad,17,Puesto Nuevo menor de 25 año,17
+codigo_modalidad_18,modalidad,18,Trabajador Discapacitado Art. 34. Ley 24147,18
+codigo_modalidad_19,modalidad,19,Puesto Nuevo. Varones y Mujeres  25 a 44 años Art. 34. Ley 24147 Ley 25250,19
+codigo_modalidad_20,modalidad,20,Pto. Nuevo Menor 25 año,20
+codigo_modalidad_21,modalidad,21,A tiempo parcial determinado (contrato a plazo fijo),21
+codigo_modalidad_22,modalidad,22,A Tiempo completo  determinado (contrato a plazo fijo),22
+codigo_modalidad_23,modalidad,23,Personal no permanente L  22248,23
+codigo_modalidad_24,modalidad,24,Personal de la Construcción L 22250,24
+codigo_modalidad_25,modalidad,25,Empleo público provincial,25
+codigo_modalidad_26,modalidad,26,Beneficiario de programa de emple,26
+codigo_modalidad_27,modalidad,27,Pasantías Ley 26427 -con obra social-,27
+codigo_modalidad_28,modalidad,28,Programas Jefes y Jefas de  Hogar,28
+codigo_modalidad_29,modalidad,29,Decreto Nº 1212/03 Aportante Autónomo,29
+codigo_modalidad_30,modalidad,30,Nuevo Periodo de Prueba Trabajador Discapacitado Art. 87. L 24013,30
+codigo_modalidad_31,modalidad,31,Trabajador Discapacitado Art. 87  L 24013,31
+codigo_modalidad_32,modalidad,32,Periodo de Prueba  6° L 25877.,32
+codigo_modalidad_33,modalidad,33,Periodo de Prueba  6° L 25877. Beneficiarios de planes Jefes y Jefas de hogar,33
+codigo_modalidad_34,modalidad,34,Periodo de Prueba  6° L 25877. Art. 34. L 24147,34
+codigo_modalidad_35,modalidad,35,Periodo de Prueba  6° L 25877. Art. 34. L 24147. Beneficiarios de planes Jefes y Jefas de hogar,35
+codigo_modalidad_36,modalidad,36,Periodo de Prueba  6° L 25877.Trabajador Discapacitado Art. 87. L 24013,36
+codigo_modalidad_37,modalidad,37,Periodo de Prueba  6° L 25877.Trab Discapacitado Art 87 L 24013 Benefi planes Jefes-Jefas hogar,37
+codigo_modalidad_38,modalidad,38,Puesto Nuevo  6° L 25877.,38
+codigo_modalidad_39,modalidad,39,Puesto Nuevo  6° L 25877. Beneficiarios de planes Jefes y Jefas de hogar,39
+codigo_modalidad_40,modalidad,40,Puesto Nuevo  6° L 25877. Art. 34. L 24147,40
+codigo_modalidad_41,modalidad,41,Puesto Nuevo  6° L 25877. Art. 34. L 24147. Beneficiarios de planes Jefes y Jefas de hogar,41
+codigo_modalidad_42,modalidad,42,Puesto Nuevo  6° L 25877.Trabajador Discapacitado Art. 87. L 24013,42
+codigo_modalidad_43,modalidad,43,Puesto Nuevo 6° L 25877.Trab Discapacitado Art 87 L.24013 Benefi planes Jefes-Jefas hogar,43
+codigo_modalidad_44,modalidad,44,Changa Solidaria. CCT 62/75,44
+codigo_modalidad_45,modalidad,45,Personal no permanente hoteles CCT 362/03 art.68 inc b,45
+codigo_modalidad_46,modalidad,46,Planta transitoria Adm Pública Naciona,46
+codigo_modalidad_47,modalidad,47,Representación gremial,47
+codigo_modalidad_48,modalidad,48,Art 4°L 24241.Traslado temporario desde el exterior ó Conv bilaterales de Seg Social,48
+codigo_modalidad_49,modalidad,49,Directores  - empleado   SA con Obra Social y LRT,49
+codigo_modalidad_50,modalidad,50,Contrato Modalidad Promovida. Reducción  50%,50
+codigo_modalidad_51,modalidad,51,Pasantías Ley 26427 -con obra social-beneficiario pension de discapacidad,51
+codigo_modalidad_95,modalidad,95,Planes Ministerio de Trabajo,95
+codigo_modalidad_96,modalidad,96,Plan Trabajo por San Luis Ley 5411/03,96
+codigo_modalidad_97,modalidad,97,Programa Trabajo para jovenes tucumanos,97
+codigo_modalidad_98,modalidad,98,BONUS 2da Oportunidad,98
+codigo_modalidad_99,modalidad,99,LRT (Directores S,99
+codigo_modalidad_100,modalidad,100,Contrato Modalidad Promovida. Reducción  100%,100
+codigo_modalidad_110,modalidad,110,Trabajo permanente prestación continua Ley 26727,110
+codigo_modalidad_111,modalidad,111,Trabajo temporario Ley 26727,111
+codigo_modalidad_112,modalidad,112,Trabajo permanente discontinuo ley 26727,112
+codigo_modalidad_113,modalidad,113,Trabjo por equipo o cuadrilla fafmilar Ley 26727,113
+codigo_modalidad_201,modalidad,201,Puesto nuevo art 16 Ley 26476 beneficio primeros 12 meses,201
+codigo_modalidad_202,modalidad,202,Puesto nuevo art 16 Ley  26476 trabajador discapacitado art.34 L.24147beneficio primeros 12 meses,202
+codigo_modalidad_203,modalidad,203,Puesto nuevo art 16 Ley 26476 trabajador discapacitado art.87 L.24013 beneficio primeros 12 meses,203
+codigo_modalidad_204,modalidad,204,Puesto nuevo art 16 Ley 26476  -meses 13 a 24- beneficio segundo año-,204
+codigo_modalidad_205,modalidad,205,Puesto nuevo art 16 Ley  26476 trabajador discapacitado art.34 L.24147  -meses 13 a 24- beneficio se,205
+codigo_modalidad_206,modalidad,206,Puesto nuevo art 16 Ley 26476 trabajador discapacitado art.87 L.24013  -meses 13 a 24- beneficio seg,206
+codigo_modalidad_211,modalidad,211,Art 11 inc b Ley 26476 Regularizacion personal no registrado,211
+codigo_modalidad_212,modalidad,212,Art 11 inc b Ley 26476.Regularizacion personal no registrado trabajador discapacitado art.34 L.24147,212
+codigo_modalidad_213,modalidad,213,Art 11 inc b Ley 26476.Regularizacion personal no registrado trabajador discapacitadoart.87 L.24013,213
+codigo_modalidad_221,modalidad,221,Art 12 Ley 26476 Regularización personal no registrado,221
+codigo_modalidad_222,modalidad,222,Art 12 Ley 26476 Regularización personal no registrado trabajador discapacitado art 34 Ley 24147,222
+codigo_modalidad_223,modalidad,223,Art 12 Ley 26476 Regularización personal no registrado trabajador discapacitado art.87 L.24013,223
+codigo_modalidad_989,modalidad,989,CCG Tabaco Salta,989
+codigo_modalidad_990,modalidad,990,CCG Tabaco Jujuy,990
+codigo_modalidad_991,modalidad,991,CCG vitivinícola de Río Negro,991
+codigo_modalidad_992,modalidad,992,CCG multiproducto del Chaco,992
+codigo_modalidad_993,modalidad,993,CCG frutihortícola de San Juan,993
+codigo_modalidad_994,modalidad,994,CCG yerba mate Misiones,994
+codigo_modalidad_995,modalidad,995,CCG vitivinícola de San Juan,995
+codigo_modalidad_996,modalidad,996,CCG vitivinícola de Mendoza,996
+codigo_modalidad_997,modalidad,997,CCG forestal del Chaco,997
+codigo_modalidad_998,modalidad,998,CCG tabaco Virginia del Chaco,998
+codigo_modalidad_999,modalidad,999,Art 11 Ley 26476.Trabajador registrado. Rectificacion real fecha de inicio,999
+codigo_incapacidad_0,incapacidad,0,No Incapacitado,0
+codigo_incapacidad_1,incapacidad,1,ILT Incapacidad Laboral Temporaria,1
+codigo_incapacidad_2,incapacidad,2,ILPPP Incapacidad Laboral Permanente Parcial Provisoria.,2
+codigo_incapacidad_3,incapacidad,3,ILPPD Incapacidad Laboral Permanente Parcial Definitiva.,3
+codigo_incapacidad_4,incapacidad,4,ILPTP Incapacidad Laboral Permanente Total Provisoria,4
+codigo_incapacidad_5,incapacidad,5,Capital de recomposición Art. 1,5
+codigo_incapacidad_6,incapacidad,6,Ajuste Definitivo ILPPD de pago mensual,6
+codigo_incapacidad_7,incapacidad,7,RENTA PERIODICA ILPPD Inc Lab Perm Parc Def   >50%<66%,7
+codigo_incapacidad_8,incapacidad,8,SRT/SSN F.Garantía/F Reserva ILT Incapacidad Laboral Temporaria,8
+codigo_incapacidad_9,incapacidad,9,SRT/SSN F.Garantía/F Reserva ILPPP Inc Lab Perm Parc Prov,9
+codigo_incapacidad_10,incapacidad,10,SRT/SSN F.Garantía/F Reserva ILPTP Inc Lab Perm Total Prov,10
+codigo_incapacidad_11,incapacidad,11,SRT/SSN F.Garantía/F Reserva ILPPD Inc Laboral Perm Parc Definitiva,11
+codigo_incapacidad_12,incapacidad,12,ILPPD Beneficios devengados art. 11 p.4,12
+codigo_incapacidad_13,incapacidad,13,INFORME Incremento salarial de trabajador siniestrado a ART,13
+codigo_zona_02_01,zona,02_01,Buenos Aires - Almirante Brown,1
+codigo_zona_02_02,zona,02_02,Buenos Aires - Avellaneda,2
+codigo_zona_02_03,zona,02_03,Buenos Aires - Berazategui,3
+codigo_zona_48,zona,48,Mendoza - Gran Mendoza,48
+codigo_zona_49,zona,49,Mendoza - Resto,49
+codigo_zona_90,zona,90,Mendoza - Las Heras-Las Cuevas,90
+codigo_zona_91,zona,91,Mendoza - Resto Las Heras,91
+codigo_zona_92,zona,92,Mendoza - Lujan de cuyo-Potrerillos,92
+codigo_zona_93,zona,93,Mendoza - Lujan de cuyo-Carrizal,93
+codigo_zona_94,zona,94,Mendoza - Lujan de cuyo-Agrelo,94
+codigo_zona_95,zona,95,Mendoza - Lujan de cuyo-Ugarteche,95
+codigo_zona_96,zona,96,Mendoza - Lujan de cuyo-Pedriel,96
+codigo_zona_97,zona,97,Mendoza - Lujan de cuyo-Las Compuertas,97
+codigo_zona_98,zona,98,Mendoza - Lujan de cuyo- Resto Distritos Lujan de Cuyo,98
+codigo_zona_A0,zona,A0,Mendoza - Tupungato-Zapata,99
+codigo_zona_A1,zona,A1,Mendoza - Tupungato-San Jose,100
+codigo_zona_A2,zona,A2,Mendoza - Tupungato-Anchoris,101
+codigo_zona_A3,zona,A3,Mendoza - Tupungato-Resto Distritos Tupungato,102
+codigo_zona_A4,zona,A4,Mendoza - Tunuyan-Los Arboles,103
+codigo_zona_A5,zona,A5,Mendoza - Tunuyan-Los Chacayes,104
+codigo_zona_A6,zona,A6,Mendoza - Tunuyan-Campo de Los Andes,105
+codigo_zona_A7,zona,A7,Mendoza - Tunuyan-Resto Distritos Tunuyan,106
+codigo_zona_A8,zona,A8,Mendoza - San Carlos-,107
+codigo_zona_A9,zona,A9,Mendoza - San Carlos-Resto Distritos San carlos,108
+codigo_zona_B0,zona,B0,Mendoza - San Rafael-Cuadro venegas,109
+codigo_zona_B1,zona,B1,Mendoza - San Rafael-Resto Distritos San Rafael,110
+codigo_zona_B2,zona,B2,Mendoza - Malargue-Malargue,111
+codigo_zona_B3,zona,B3,Mendoza - Malargue-Rio Grande,112
+codigo_zona_B4,zona,B4,Mendoza - Malargue-Rio Barrancas,113
+codigo_zona_B5,zona,B5,Mendoza - Malargue-Agua escondida,114
+codigo_zona_B6,zona,B6,Mendoza - Malargue-Resto Distrito Malargue,115
+codigo_zona_B7,zona,B7,Mendoza - Maipu-Russell,116
+codigo_zona_B8,zona,B8,Mendoza - Maipu-Cruz de Piedra,117
+codigo_zona_B9,zona,B9,Mendoza - Maipu-Lumlunta,118
+codigo_zona_C0,zona,C0,Mendoza - Maipu-Las Barrancas,119
+codigo_zona_C1,zona,C1,Mendoza - Maipu-RestoDistritos Maipu,120
+codigo_zona_C2,zona,C2,Mendoza - Rivadavia-El mirador,121
+codigo_zona_C3,zona,C3,Mendoza - Rivadavia-Los Campamentos,122
+codigo_zona_C4,zona,C4,Mendoza - Rivadavia-Los Arboles,123
+codigo_zona_C5,zona,C5,Mendoza - Rivadavia-Reduccion,124
+codigo_zona_C6,zona,C6,Mendoza - Rivadavia-Medrano,125
+codigo_zona_C7,zona,C7,Mendoza - Rivadavia-Resto Distritos Rivadavia,126
+codigo_zona_48_01,zona,48_01,Mendoza - Gran Mendoza,4801

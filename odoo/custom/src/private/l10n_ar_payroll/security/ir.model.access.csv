@@ -1,0 +1,17 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ar_payroll_codigo_user,ar.payroll.codigo user,model_ar_payroll_codigo,payroll.group_payroll_user,1,0,0,0
+access_ar_payroll_codigo_manager,ar.payroll.codigo manager,model_ar_payroll_codigo,payroll.group_payroll_manager,1,1,1,1
+access_ar_payroll_obra_social_user,ar.payroll.obra_social user,model_ar_payroll_obra_social,payroll.group_payroll_user,1,0,0,0
+access_ar_payroll_obra_social_manager,ar.payroll.obra_social manager,model_ar_payroll_obra_social,payroll.group_payroll_manager,1,1,1,1
+access_ar_payroll_sindicato_user,ar.payroll.sindicato user,model_ar_payroll_sindicato,payroll.group_payroll_user,1,0,0,0
+access_ar_payroll_sindicato_manager,ar.payroll.sindicato manager,model_ar_payroll_sindicato,payroll.group_payroll_manager,1,1,1,1
+access_ar_payroll_convenio_user,ar.payroll.convenio user,model_ar_payroll_convenio,payroll.group_payroll_user,1,0,0,0
+access_ar_payroll_convenio_manager,ar.payroll.convenio manager,model_ar_payroll_convenio,payroll.group_payroll_manager,1,1,1,1
+access_ar_payroll_categoria_user,ar.payroll.categoria user,model_ar_payroll_categoria,payroll.group_payroll_user,1,0,0,0
+access_ar_payroll_categoria_manager,ar.payroll.categoria manager,model_ar_payroll_categoria,payroll.group_payroll_manager,1,1,1,1
+access_ar_payroll_categoria_escala_user,ar.payroll.categoria_escala user,model_ar_payroll_categoria_escala,payroll.group_payroll_user,1,0,0,0
+access_ar_payroll_categoria_escala_manager,ar.payroll.categoria_escala manager,model_ar_payroll_categoria_escala,payroll.group_payroll_manager,1,1,1,1
+access_ar_payroll_asignacion_user,ar.payroll.asignacion user,model_ar_payroll_asignacion,payroll.group_payroll_user,1,0,0,0
+access_ar_payroll_asignacion_manager,ar.payroll.asignacion manager,model_ar_payroll_asignacion,payroll.group_payroll_manager,1,1,1,1
+access_ar_payroll_familiar_hr,ar.payroll.familiar hr,model_ar_payroll_familiar,hr.group_hr_user,1,1,1,1
+access_ar_payroll_familiar_payroll,ar.payroll.familiar payroll,model_ar_payroll_familiar,payroll.group_payroll_user,1,0,0,0

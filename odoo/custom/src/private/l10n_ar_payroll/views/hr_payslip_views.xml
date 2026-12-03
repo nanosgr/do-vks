@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <record id="hr_payslip_view_form" model="ir.ui.view">
+        <field name="name">hr.payslip.form.ar.payroll</field>
+        <field name="model">hr.payslip</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_view_form" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//group[@name='right']/field[@name='credit_note']"
+                position="before"
+            >
+                <field name="ar_tipo_liquidacion" readonly="state != 'draft'" />
+                <field name="ar_numero_recibo" readonly="state != 'draft'" />
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_payslip_run_view_form" model="ir.ui.view">
+        <field name="name">hr.payslip.run.form.ar.payroll</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_run_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='other']" position="inside">
+                <field name="ar_tipo_liquidacion" readonly="state != 'draft'" />
+                <field name="ar_numero_recibo" readonly="state != 'draft'" />
+                <field name="ar_orden" readonly="state != 'draft'" />
+            </xpath>
+            <xpath
+                expr="//field[@name='slip_ids']/preceding-sibling::separator[1]"
+                position="before"
+            >
+                <group>
+                    <group string="Pago">
+                        <field name="ar_fecha_pago" />
+                        <field name="ar_lugar_pago" />
+                    </group>
+                    <group string="Último depósito de aportes">
+                        <field name="ar_fecha_deposito" />
+                        <field name="ar_periodo_deposito" />
+                        <field name="ar_banco_deposito" />
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -34,6 +34,48 @@ class HrPayslip(models.Model):
         engine.contexto(localdict).registrar_linea(rule, line)
         return localdict, lines_dict
 
+    def compute_sheet(self):
+        for payslip in self:
+            payslip._ng_ensure_inputs()
+        return super().compute_sheet()
+
+    def _ng_ensure_inputs(self):
+        """Crea las entradas de los conceptos NG con valores manuales que
+        falten (p. ej. recibos generados por lote, donde OCA no las crea)."""
+        self.ensure_one()
+        contracts = self._get_employee_contracts()
+        if not contracts:
+            return
+        existentes = {
+            ((i.code or "").upper(), i.contract_id.id) for i in self.input_line_ids
+        }
+        nuevas = []
+        for rule in self._get_salary_rules():
+            if not rule.code or not (
+                rule.ng_permite_unidad_manual or rule.ng_permite_importe_manual
+            ):
+                continue
+            for contract in contracts:
+                if (rule.code.upper(), contract.id) in existentes:
+                    continue
+                vals = {
+                    "name": rule.ng_leyenda_importe
+                    or rule.ng_leyenda_unidad
+                    or rule.name,
+                    "code": rule.code,
+                    "contract_id": contract.id,
+                    "payslip_id": self.id,
+                }
+                vals.update(self._ng_input_defaults(rule, contract))
+                nuevas.append(vals)
+        if nuevas:
+            self.env["hr.payslip.input"].create(nuevas)
+
+    def _ng_input_defaults(self, rule, contract):
+        """Valores iniciales {'amount', 'amount_qty'} de la entrada manual de
+        ``rule``. Para extender (p. ej. valores por defecto por asignación)."""
+        return {}
+
     # ------------------------------------------------------------------
     # Variables
     # ------------------------------------------------------------------

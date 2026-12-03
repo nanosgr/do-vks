@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Vikingo Software
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo noupdate="1">
+    <record id="categoria_rem" model="hr.salary.rule.category">
+        <field name="name">Remunerativo</field>
+        <field name="code">AR_REM</field>
+        <field name="ng_columna">REMUNERATIVO</field>
+    </record>
+    <record id="categoria_norem" model="hr.salary.rule.category">
+        <field name="name">No remunerativo</field>
+        <field name="code">AR_NOREM</field>
+        <field name="ng_columna">NO_REMUNERATIVO</field>
+    </record>
+    <record id="categoria_desc" model="hr.salary.rule.category">
+        <field name="name">Descuento</field>
+        <field name="code">AR_DESC</field>
+        <field name="ng_columna">DESCUENTO</field>
+    </record>
+    <record id="categoria_contrib" model="hr.salary.rule.category">
+        <field name="name">Contribución patronal</field>
+        <field name="code">AR_CONTRIB</field>
+        <field name="ng_columna">CONTRIBUCION</field>
+    </record>
+    <record id="categoria_aux" model="hr.salary.rule.category">
+        <field name="name">Auxiliar</field>
+        <field name="code">AR_AUX</field>
+        <field name="ng_columna">AUXILIAR</field>
+    </record>
+</odoo>
