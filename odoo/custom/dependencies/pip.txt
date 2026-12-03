@@ -9,3 +9,4 @@ ovh
 paramiko<4
 pyyaml
 tldextract
+/opt/odoo/custom/dependencies/ng_motor-0.2.1-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
